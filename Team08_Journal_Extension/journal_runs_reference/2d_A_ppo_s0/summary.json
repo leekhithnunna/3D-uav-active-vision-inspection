@@ -1,0 +1,25 @@
+{
+  "name": "2d_A_ppo_s0",
+  "world": "2d",
+  "agent": "A",
+  "algo": "ppo",
+  "tag": "",
+  "seed": 0,
+  "detector": "learned",
+  "steps": 150000,
+  "preset": "day",
+  "train_minutes": 2.07,
+  "wind": 0.0,
+  "stochastic": false,
+  "test": {
+    "success": 0.0,
+    "steps": 188.2,
+    "coverage": 0.999609375,
+    "mean_uncertainty": 0.32706352323293686,
+    "defects_found": 17.95,
+    "false_positives": 3.1,
+    "miou": 0.4266319930553436,
+    "energy_used": 1.0000000000000007,
+    "return": 5.5457246878202415
+  }
+}

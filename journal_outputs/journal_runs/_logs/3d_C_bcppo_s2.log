@@ -1,0 +1,47 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796264113.361255   40296 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796264117.380017   40296 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+sub-agents inside the options: {'A': 'journal 3d A dqfd', 'B': 'journal 3d B ppo'}
+behaviour cloning: 200 teacher missions, 11575 decisions
+Eval num_timesteps=2000, episode_reward=107.99 +/- 16.41
+Episode length: 59.90 +/- 6.30
+New best mean reward!
+Eval num_timesteps=4000, episode_reward=116.24 +/- 17.66
+Episode length: 70.30 +/- 10.61
+New best mean reward!
+Eval num_timesteps=6000, episode_reward=127.97 +/- 10.33
+Episode length: 76.10 +/- 6.83
+New best mean reward!
+Eval num_timesteps=8000, episode_reward=119.75 +/- 13.92
+Episode length: 76.40 +/- 6.61
+Eval num_timesteps=10000, episode_reward=129.69 +/- 9.95
+Episode length: 76.80 +/- 9.23
+New best mean reward!
+Eval num_timesteps=12000, episode_reward=139.06 +/- 11.56
+Episode length: 87.70 +/- 7.81
+New best mean reward!
+Eval num_timesteps=14000, episode_reward=126.90 +/- 25.73
+Episode length: 82.20 +/- 6.52
+Eval num_timesteps=16000, episode_reward=135.32 +/- 10.95
+Episode length: 85.80 +/- 7.59
+Eval num_timesteps=18000, episode_reward=130.59 +/- 30.34
+Episode length: 87.10 +/- 6.95
+Eval num_timesteps=20000, episode_reward=147.98 +/- 10.28
+Episode length: 97.90 +/- 6.73
+New best mean reward!
+Eval num_timesteps=22000, episode_reward=132.35 +/- 19.66
+Episode length: 96.60 +/- 8.50
+Eval num_timesteps=24000, episode_reward=143.27 +/- 11.58
+Episode length: 90.30 +/- 5.98
+Eval num_timesteps=26000, episode_reward=136.56 +/- 11.81
+Episode length: 99.90 +/- 6.67
+Eval num_timesteps=28000, episode_reward=131.94 +/- 28.10
+Episode length: 94.80 +/- 8.77
+Eval num_timesteps=30000, episode_reward=149.01 +/- 10.12
+Episode length: 87.40 +/- 5.95
+New best mean reward!
+[done] 3d_C_bcppo_s2: 5.0 min | test success 1.000 steps 92.050 coverage 0.991 mean_uncertainty 0.271 defects_found 48.200 false_positives 11.400 miou 0.594 energy_used 0.786 return 141.919

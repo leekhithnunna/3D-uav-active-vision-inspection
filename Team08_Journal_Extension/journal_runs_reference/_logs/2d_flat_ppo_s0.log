@@ -1,0 +1,39 @@
+Eval num_timesteps=10000, episode_reward=4.72 +/- 6.52
+Episode length: 200.00 +/- 0.00
+New best mean reward!
+Eval num_timesteps=20000, episode_reward=5.59 +/- 4.98
+Episode length: 139.90 +/- 39.40
+New best mean reward!
+Eval num_timesteps=30000, episode_reward=27.19 +/- 12.83
+Episode length: 158.20 +/- 35.28
+New best mean reward!
+Eval num_timesteps=40000, episode_reward=28.88 +/- 6.57
+Episode length: 175.00 +/- 29.02
+New best mean reward!
+Eval num_timesteps=50000, episode_reward=17.00 +/- 18.64
+Episode length: 164.00 +/- 40.64
+Eval num_timesteps=60000, episode_reward=45.49 +/- 8.65
+Episode length: 170.00 +/- 20.52
+New best mean reward!
+Eval num_timesteps=70000, episode_reward=36.97 +/- 8.86
+Episode length: 194.00 +/- 2.37
+Eval num_timesteps=80000, episode_reward=40.03 +/- 11.60
+Episode length: 191.30 +/- 9.64
+Eval num_timesteps=90000, episode_reward=36.89 +/- 8.77
+Episode length: 193.00 +/- 4.24
+Eval num_timesteps=100000, episode_reward=49.56 +/- 8.08
+Episode length: 143.70 +/- 15.27
+New best mean reward!
+Eval num_timesteps=110000, episode_reward=47.65 +/- 13.14
+Episode length: 178.50 +/- 21.57
+Eval num_timesteps=120000, episode_reward=45.28 +/- 9.80
+Episode length: 193.50 +/- 8.89
+Eval num_timesteps=130000, episode_reward=54.10 +/- 9.01
+Episode length: 155.30 +/- 32.53
+New best mean reward!
+Eval num_timesteps=140000, episode_reward=61.09 +/- 6.62
+Episode length: 108.30 +/- 16.96
+New best mean reward!
+Eval num_timesteps=150000, episode_reward=60.37 +/- 7.66
+Episode length: 151.30 +/- 12.87
+[done] 2d_flat_ppo_s0: 2.5 min | test success 0.950 steps 132.550 coverage 0.980 mean_uncertainty 0.318 defects_found 21.250 false_positives 3.050 miou 0.515 energy_used 0.734 return 59.296

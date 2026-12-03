@@ -1,0 +1,12 @@
+# Team 08 end-sem - Colab / local requirements (Python 3.10-3.13; models were saved with Python 3.13, SB3 2.9.0, Gymnasium 1.3.0)
+# Colab already has torch, numpy, pandas, matplotlib, pillow; the notebooks install only what is missing.
+stable-baselines3==2.9.0
+gymnasium==1.3.0
+numpy>=2.0
+pandas
+matplotlib
+pyyaml
+rich
+pillow
+pytest
+tensorboard

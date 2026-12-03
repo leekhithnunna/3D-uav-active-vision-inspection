@@ -1,0 +1,58 @@
+warm-started from uav_inspection/agentA/best/best_model.zip
+Eval num_timesteps=10000, episode_reward=7.03 +/- 1.30
+Episode length: 188.20 +/- 18.84
+New best mean reward!
+Eval num_timesteps=20000, episode_reward=7.73 +/- 1.00
+Episode length: 180.90 +/- 23.42
+New best mean reward!
+Eval num_timesteps=30000, episode_reward=8.74 +/- 3.91
+Episode length: 190.90 +/- 7.67
+New best mean reward!
+Eval num_timesteps=40000, episode_reward=9.91 +/- 4.87
+Episode length: 172.00 +/- 23.58
+New best mean reward!
+Eval num_timesteps=50000, episode_reward=8.18 +/- 4.55
+Episode length: 194.40 +/- 6.18
+Eval num_timesteps=60000, episode_reward=7.51 +/- 1.23
+Episode length: 184.60 +/- 12.87
+Eval num_timesteps=70000, episode_reward=9.03 +/- 7.24
+Episode length: 185.80 +/- 24.00
+Eval num_timesteps=80000, episode_reward=8.74 +/- 0.93
+Episode length: 172.30 +/- 14.14
+Eval num_timesteps=90000, episode_reward=7.07 +/- 0.86
+Episode length: 194.90 +/- 1.87
+Eval num_timesteps=100000, episode_reward=7.91 +/- 0.93
+Episode length: 191.70 +/- 4.61
+Eval num_timesteps=110000, episode_reward=10.70 +/- 9.07
+Episode length: 171.50 +/- 35.62
+New best mean reward!
+Eval num_timesteps=120000, episode_reward=-0.19 +/- 1.03
+Episode length: 191.10 +/- 4.48
+Eval num_timesteps=130000, episode_reward=11.20 +/- 11.33
+Episode length: 165.60 +/- 35.62
+New best mean reward!
+Eval num_timesteps=140000, episode_reward=5.74 +/- 3.73
+Episode length: 186.70 +/- 21.99
+Eval num_timesteps=150000, episode_reward=8.46 +/- 3.36
+Episode length: 191.10 +/- 6.52
+Eval num_timesteps=160000, episode_reward=12.25 +/- 9.39
+Episode length: 170.00 +/- 29.54
+New best mean reward!
+Eval num_timesteps=170000, episode_reward=8.19 +/- 0.65
+Episode length: 187.80 +/- 4.81
+Eval num_timesteps=180000, episode_reward=9.41 +/- 8.97
+Episode length: 182.60 +/- 33.12
+Eval num_timesteps=190000, episode_reward=5.32 +/- 0.89
+Episode length: 197.50 +/- 1.02
+Eval num_timesteps=200000, episode_reward=8.76 +/- 1.64
+Episode length: 172.60 +/- 7.68
+Eval num_timesteps=210000, episode_reward=4.89 +/- 0.94
+Episode length: 197.20 +/- 1.89
+Eval num_timesteps=220000, episode_reward=-2.85 +/- 0.93
+Episode length: 198.10 +/- 0.94
+Eval num_timesteps=230000, episode_reward=4.31 +/- 3.78
+Episode length: 192.60 +/- 4.78
+Eval num_timesteps=240000, episode_reward=0.92 +/- 2.05
+Episode length: 192.20 +/- 7.77
+Eval num_timesteps=250000, episode_reward=0.49 +/- 2.34
+Episode length: 193.10 +/- 6.61

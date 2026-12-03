@@ -1,0 +1,61 @@
+behaviour cloning: 300 rule missions, 6900 decisions, refine share 0.31, imitation accuracy 0.70
+Eval num_timesteps=5000, episode_reward=64.96 +/- 3.28
+Episode length: 26.00 +/- 1.55
+New best mean reward!
+Eval num_timesteps=10000, episode_reward=68.81 +/- 4.55
+Episode length: 26.60 +/- 1.96
+New best mean reward!
+Eval num_timesteps=15000, episode_reward=69.04 +/- 4.55
+Episode length: 26.30 +/- 2.37
+New best mean reward!
+Eval num_timesteps=20000, episode_reward=67.57 +/- 4.64
+Episode length: 24.60 +/- 2.06
+Eval num_timesteps=25000, episode_reward=67.67 +/- 5.84
+Episode length: 25.00 +/- 2.24
+Eval num_timesteps=30000, episode_reward=68.52 +/- 2.66
+Episode length: 24.70 +/- 2.10
+Eval num_timesteps=35000, episode_reward=66.74 +/- 3.29
+Episode length: 25.20 +/- 1.89
+Eval num_timesteps=40000, episode_reward=69.03 +/- 2.33
+Episode length: 26.40 +/- 1.20
+Eval num_timesteps=45000, episode_reward=68.44 +/- 3.17
+Episode length: 27.30 +/- 1.62
+Eval num_timesteps=50000, episode_reward=68.69 +/- 5.92
+Episode length: 25.30 +/- 1.49
+Eval num_timesteps=55000, episode_reward=69.75 +/- 3.72
+Episode length: 24.50 +/- 1.20
+New best mean reward!
+Eval num_timesteps=60000, episode_reward=71.27 +/- 4.28
+Episode length: 26.60 +/- 1.56
+New best mean reward!
+Eval num_timesteps=65000, episode_reward=68.91 +/- 4.71
+Episode length: 25.60 +/- 1.02
+Eval num_timesteps=70000, episode_reward=69.71 +/- 3.03
+Episode length: 26.20 +/- 1.08
+Eval num_timesteps=75000, episode_reward=69.42 +/- 6.25
+Episode length: 25.60 +/- 1.28
+Eval num_timesteps=80000, episode_reward=68.14 +/- 4.79
+Episode length: 24.00 +/- 1.41
+Eval num_timesteps=85000, episode_reward=69.35 +/- 3.93
+Episode length: 25.00 +/- 1.34
+Eval num_timesteps=90000, episode_reward=71.55 +/- 3.43
+Episode length: 26.20 +/- 1.17
+New best mean reward!
+Eval num_timesteps=95000, episode_reward=70.70 +/- 3.51
+Episode length: 25.60 +/- 0.80
+Eval num_timesteps=100000, episode_reward=69.73 +/- 3.53
+Episode length: 25.80 +/- 0.87
+training time 4.6 min
+policy                                          return   success     steps defects_f false_pos      miou energy_us
+PPO quality-aware, closed loop (end-sem) [stochastic]    68.934     1.000    26.125    23.400     1.425     0.613     0.882
+PPO quality-aware, closed loop (end-sem) [argmax]    69.352     1.000    26.675    23.500     1.475     0.619     0.892
+A2C Part I (scripted sub-agents)                64.640     1.000    17.075    22.350     1.725     0.558     0.475
+A2C Part I (+ learned A)                        67.268     1.000    29.975    23.100     1.450     0.589     0.777
+RuleSupervisor                                  64.781     0.950    23.350    22.350     1.900     0.574     0.929
+PPO quality-aware, closed loop (end-sem) [stochastic] explore 0.77  refine 0.19  return 0.04
+PPO quality-aware, closed loop (end-sem) [argmax] explore 0.79  refine 0.17  return 0.04
+A2C Part I (scripted sub-agents)             explore 0.94  refine 0.00  return 0.06
+A2C Part I (+ learned A)                     explore 0.97  refine 0.00  return 0.03
+RuleSupervisor                               explore 0.65  refine 0.31  return 0.04
+
+All outputs in /home/claude/ref_runs/agentC_final

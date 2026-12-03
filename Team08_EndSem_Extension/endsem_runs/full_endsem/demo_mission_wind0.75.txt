@@ -1,0 +1,38 @@
+END-SEM mission, wind strength 0.75
+decision  0: Explore (-> Agent A)   reward  +7.86 | coverage 0.15 defects  4/26 mIoU 0.082 battery 0.97
+decision  1: Explore (-> Agent A)   reward +11.60 | coverage 0.27 defects  8/26 mIoU 0.174 battery 0.94
+decision  2: Explore (-> Agent A)   reward  +5.01 | coverage 0.38 defects 10/26 mIoU 0.214 battery 0.92
+decision  3: Explore (-> Agent A)   reward  +7.45 | coverage 0.62 defects 13/26 mIoU 0.264 battery 0.89
+decision  4: Explore (-> Agent A)   reward  +8.03 | coverage 0.70 defects 16/26 mIoU 0.329 battery 0.86
+decision  5: Explore (-> Agent A)   reward +10.82 | coverage 0.82 defects 20/26 mIoU 0.402 battery 0.83
+decision  6: Explore (-> Agent A)   reward  +4.98 | coverage 0.90 defects 22/26 mIoU 0.427 battery 0.81
+decision  7: Explore (-> Agent A)   reward  +5.46 | coverage 0.98 defects 24/26 mIoU 0.465 battery 0.78
+decision  8: Explore (-> Agent A)   reward  +0.82 | coverage 0.98 defects 24/26 mIoU 0.486 battery 0.75
+decision  9: Explore (-> Agent A)   reward  +0.58 | coverage 0.98 defects 24/26 mIoU 0.501 battery 0.73
+decision 10: Explore (-> Agent A)   reward  +0.47 | coverage 0.98 defects 24/26 mIoU 0.514 battery 0.70
+decision 11: Explore (-> Agent A)   reward  -0.01 | coverage 0.98 defects 24/26 mIoU 0.514 battery 0.68
+decision 12: Explore (-> Agent A)   reward  +0.17 | coverage 0.98 defects 24/26 mIoU 0.519 battery 0.65
+decision 13: Explore (-> Agent A)   reward  +2.77 | coverage 0.98 defects 25/26 mIoU 0.539 battery 0.63
+decision 14: Explore (-> Agent A)   reward  +0.40 | coverage 0.98 defects 25/26 mIoU 0.549 battery 0.60
+decision 15: Explore (-> Agent A)   reward  -0.01 | coverage 1.00 defects 25/26 mIoU 0.549 battery 0.58
+decision 16: Explore (-> Agent A)   reward  +0.70 | coverage 1.00 defects 25/26 mIoU 0.567 battery 0.55
+decision 17: Explore (-> Agent A)   reward  +0.83 | coverage 1.00 defects 25/26 mIoU 0.589 battery 0.53
+decision 18: Explore (-> Agent A)   reward  +0.22 | coverage 1.00 defects 25/26 mIoU 0.595 battery 0.50
+decision 19: Explore (-> Agent A)   reward  +0.32 | coverage 1.00 defects 25/26 mIoU 0.603 battery 0.48
+decision 20: Explore (-> Agent A)   reward  -0.01 | coverage 1.00 defects 25/26 mIoU 0.603 battery 0.45
+decision 21: Refine  (-> Agent B)   reward  -0.03 | coverage 1.00 defects 25/26 mIoU 0.603 battery 0.39
+decision 22: Refine  (-> Agent B)   reward  +0.22 | coverage 1.00 defects 25/26 mIoU 0.610 battery 0.33
+decision 23: Refine  (-> Agent B)   reward  +0.04 | coverage 1.00 defects 25/26 mIoU 0.612 battery 0.26
+decision 24: Refine  (-> Agent B)   reward  +0.30 | coverage 1.00 defects 25/26 mIoU 0.621 battery 0.17
+decision 25: Return home            reward  +3.10 | coverage 1.00 defects 25/26 mIoU 0.621 battery 0.17
+MISSION END: return 72.08, safe return = True, mIoU = 0.621, false positives = 1
+final map (U=UAV, .=unseen, digit=uncertainty x10):
+U323221111111114
+3101223353223223
+0222332223223121
+0122225535353231
+0231222233332341
+3132322222111111
+2312311225211221
+2222326232411111
+alt=low battery=0.17

@@ -1,0 +1,12 @@
+# Team 08 journal extension (Python 3.10-3.13). Colab already has torch, numpy, scipy, pandas, matplotlib, pillow.
+stable-baselines3==2.9.0
+sb3-contrib==2.9.0
+gymnasium==1.3.0
+numpy>=2.0
+scipy
+pandas
+matplotlib
+pillow
+pyyaml
+rich
+pytest

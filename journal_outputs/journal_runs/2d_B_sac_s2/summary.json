@@ -1,0 +1,26 @@
+{
+  "name": "2d_B_sac_s2",
+  "world": "2d",
+  "agent": "B",
+  "algo": "sac",
+  "tag": "",
+  "seed": 2,
+  "demo": null,
+  "detector": "learned",
+  "steps": 60000,
+  "preset": "day",
+  "train_minutes": 25.19,
+  "wind": 1.0,
+  "stochastic": false,
+  "test": {
+    "success": 0.76,
+    "steps": 17.46,
+    "coverage": 0.07765625,
+    "mean_uncertainty": 0.9503929334878921,
+    "defects_found": 0.9,
+    "false_positives": 0.18,
+    "miou": 0.016981852828103,
+    "energy_used": 0.13968000000000014,
+    "return": 3.495947828334756
+  }
+}

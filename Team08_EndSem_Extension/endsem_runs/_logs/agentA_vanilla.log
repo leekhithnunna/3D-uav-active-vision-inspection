@@ -1,0 +1,55 @@
+Eval num_timesteps=10000, episode_reward=6.23 +/- 3.20
+Episode length: 158.70 +/- 29.44
+New best mean reward!
+Eval num_timesteps=20000, episode_reward=1.77 +/- 2.89
+Episode length: 180.00 +/- 32.02
+Eval num_timesteps=30000, episode_reward=19.63 +/- 14.08
+Episode length: 149.60 +/- 50.63
+New best mean reward!
+Eval num_timesteps=40000, episode_reward=-2.19 +/- 3.47
+Episode length: 195.00 +/- 5.10
+Eval num_timesteps=50000, episode_reward=15.92 +/- 16.66
+Episode length: 145.50 +/- 43.31
+Eval num_timesteps=60000, episode_reward=15.56 +/- 9.99
+Episode length: 121.00 +/- 11.20
+Eval num_timesteps=70000, episode_reward=-10.80 +/- 0.24
+Episode length: 198.10 +/- 0.30
+Eval num_timesteps=80000, episode_reward=25.33 +/- 11.71
+Episode length: 133.30 +/- 41.99
+New best mean reward!
+Eval num_timesteps=90000, episode_reward=31.94 +/- 8.54
+Episode length: 100.30 +/- 37.60
+New best mean reward!
+Eval num_timesteps=100000, episode_reward=32.17 +/- 4.89
+Episode length: 109.00 +/- 29.89
+New best mean reward!
+Eval num_timesteps=110000, episode_reward=25.95 +/- 10.89
+Episode length: 112.30 +/- 31.79
+Eval num_timesteps=120000, episode_reward=32.03 +/- 8.93
+Episode length: 96.70 +/- 37.66
+Eval num_timesteps=130000, episode_reward=37.61 +/- 0.48
+Episode length: 76.80 +/- 3.37
+New best mean reward!
+Eval num_timesteps=140000, episode_reward=37.27 +/- 0.89
+Episode length: 77.50 +/- 5.57
+Eval num_timesteps=150000, episode_reward=2.19 +/- 2.11
+Episode length: 194.10 +/- 6.27
+Eval num_timesteps=160000, episode_reward=35.83 +/- 0.55
+Episode length: 88.20 +/- 3.71
+Eval num_timesteps=170000, episode_reward=34.01 +/- 9.82
+Episode length: 91.80 +/- 35.95
+Eval num_timesteps=180000, episode_reward=34.65 +/- 8.26
+Episode length: 78.10 +/- 16.07
+Eval num_timesteps=190000, episode_reward=32.64 +/- 8.71
+Episode length: 97.30 +/- 24.26
+Eval num_timesteps=200000, episode_reward=34.93 +/- 11.74
+Episode length: 79.60 +/- 39.59
+training time 4.4 min
+policy                                          return   success     steps defects_f      miou energy_us
+dqn (end-sem)                                   36.004     1.000    86.250    22.700     0.554     0.457
+DQN Part I (analytic)                           35.060     1.000    88.300    21.800     0.539     0.502
+raster_mid                                       6.202     0.000   199.000    20.950     0.500     1.000
+raster_low (dense)                              35.427     1.000   123.000    23.500     0.626     0.625
+over-estimation check (predicted max Q vs actual discounted return): {'q_pred_mean': 18.31230354309082, 'return_mean': 28.572616339964515, 'bias_mean': -10.260312796873693}
+
+All outputs in /home/claude/ref_runs/agentA_vanilla

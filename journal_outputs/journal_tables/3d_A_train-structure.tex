@@ -1,0 +1,18 @@
+\begin{table}[t]
+\centering
+\small
+\caption{3D Agent A, train-structure, real-image uncertainty}
+\begin{tabular}{lccccccc}
+\toprule
+Policy & success & steps & energy & defects & mIoU & return & $p$ \\
+\midrule
+dqfd & 1.000 $\pm$ 0.000 & 235.000 $\pm$ 0.000 & 0.356 $\pm$ 0.000 & 47.100 $\pm$ 0.000 & 0.574 $\pm$ 0.000 & 35.414 $\pm$ 0.000 & 1.000 \\
+ddqn & 0.050 $\pm$ 0.124 & 425.033 $\pm$ 22.523 & 0.749 $\pm$ 0.062 & 41.733 $\pm$ 7.605 & 0.496 $\pm$ 0.103 & -0.747 $\pm$ 6.910 & <0.001 \\
+dqn & 0.017 $\pm$ 0.072 & 427.067 $\pm$ 16.924 & 0.614 $\pm$ 0.134 & 39.483 $\pm$ 1.844 & 0.463 $\pm$ 0.035 & -2.109 $\pm$ 3.644 & <0.001 \\
+ppo & 0.000 $\pm$ 0.000 & 431.000 $\pm$ 0.000 & 0.720 $\pm$ 0.181 & 39.433 $\pm$ 7.185 & 0.471 $\pm$ 0.108 & -3.148 $\pm$ 4.974 & <0.001 \\
+qrdqn & 0.017 $\pm$ 0.072 & 429.817 $\pm$ 5.091 & 0.683 $\pm$ 0.189 & 36.833 $\pm$ 13.091 & 0.430 $\pm$ 0.169 & -3.229 $\pm$ 6.422 & <0.001 \\
+NBV info-gain planner (baseline) & 1.000 $\pm$ 0.000 & 235.000 $\pm$ 3.876 & 0.356 $\pm$ 0.006 & 47.100 $\pm$ 1.051 & 0.574 $\pm$ 0.020 & 35.414 $\pm$ 0.253 & - \\
+CPP coverage planner (baseline) & 1.000 $\pm$ 0.000 & 310.900 $\pm$ 1.325 & 0.529 $\pm$ 0.002 & 48.800 $\pm$ 1.050 & 0.607 $\pm$ 0.021 & 28.478 $\pm$ 0.173 & - \\
+\bottomrule
+\end{tabular}
+\end{table}

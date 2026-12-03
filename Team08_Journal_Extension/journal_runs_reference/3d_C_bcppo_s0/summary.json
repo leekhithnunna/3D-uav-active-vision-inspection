@@ -1,0 +1,30 @@
+{
+  "name": "3d_C_bcppo_s0",
+  "world": "3d",
+  "agent": "C",
+  "algo": "bcppo",
+  "tag": "",
+  "seed": 0,
+  "demo": null,
+  "detector": "learned",
+  "steps": 30000,
+  "preset": "day",
+  "train_minutes": 2.83,
+  "wind": 0.0,
+  "stochastic": true,
+  "test": {
+    "success": 0.95,
+    "steps": 95.55,
+    "coverage": 0.993840579710145,
+    "mean_uncertainty": 0.27105496525764466,
+    "defects_found": 48.25,
+    "false_positives": 10.95,
+    "miou": 0.5949119344353676,
+    "energy_used": 0.8426666666666662,
+    "return": 141.7977014904422
+  },
+  "subagents": {
+    "A": "journal 3d A dqfd",
+    "B": "journal 3d B td3"
+  }
+}

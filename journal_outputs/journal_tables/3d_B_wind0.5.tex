@@ -1,0 +1,17 @@
+\begin{table}[t]
+\centering
+\small
+\caption{3D Agent B, wind=0.5, real-image uncertainty}
+\begin{tabular}{lcccc}
+\toprule
+Policy & success & steps & return & $p$ \\
+\midrule
+ppo & 0.940 $\pm$ 0.000 & 12.650 $\pm$ 0.129 & 4.099 $\pm$ 0.013 & 1.000 \\
+td3 & 0.743 $\pm$ 0.685 & 19.047 $\pm$ 12.782 & 2.694 $\pm$ 5.264 & <0.001 \\
+ddpg & 0.620 $\pm$ 1.070 & 22.680 $\pm$ 13.340 & 1.757 $\pm$ 8.354 & <0.001 \\
+sac & 0.590 $\pm$ 0.883 & 22.527 $\pm$ 12.844 & 1.535 $\pm$ 6.833 & <0.001 \\
+scripted approach (baseline) & 0.940 $\pm$ 0.045 & 12.380 $\pm$ 1.075 & 4.092 $\pm$ 0.933 & - \\
+wind-aware scripted (baseline) & 0.940 $\pm$ 0.045 & 12.240 $\pm$ 1.105 & 4.099 $\pm$ 0.933 & - \\
+\bottomrule
+\end{tabular}
+\end{table}

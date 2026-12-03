@@ -1,0 +1,26 @@
+{
+  "name": "3d_A_dqfd_rand_s0",
+  "world": "3d",
+  "agent": "A",
+  "algo": "dqfd",
+  "tag": "rand",
+  "seed": 0,
+  "demo": "nbv",
+  "detector": "learned",
+  "steps": 150000,
+  "preset": "day",
+  "train_minutes": 8.68,
+  "wind": 0.0,
+  "stochastic": false,
+  "test": {
+    "success": 0.85,
+    "steps": 280.4,
+    "coverage": 0.9924132220483649,
+    "mean_uncertainty": 0.28091847598552705,
+    "defects_found": 46.5,
+    "false_positives": 9.3,
+    "miou": 0.5633485928177834,
+    "energy_used": 0.42341633589822186,
+    "return": 28.444942784387166
+  }
+}

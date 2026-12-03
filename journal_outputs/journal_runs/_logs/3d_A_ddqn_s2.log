@@ -1,0 +1,48 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796238444.096874   61383 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+I0000 00:00:1796238444.257986   61383 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796238450.050127   61383 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+Eval num_timesteps=10000, episode_reward=-18.23 +/- 0.20
+Episode length: 431.00 +/- 0.00
+New best mean reward!
+Eval num_timesteps=20000, episode_reward=-13.43 +/- 0.22
+Episode length: 431.00 +/- 0.00
+New best mean reward!
+Eval num_timesteps=30000, episode_reward=-6.86 +/- 0.24
+Episode length: 431.00 +/- 0.00
+New best mean reward!
+Eval num_timesteps=40000, episode_reward=-6.41 +/- 0.21
+Episode length: 431.00 +/- 0.00
+New best mean reward!
+Eval num_timesteps=50000, episode_reward=-3.83 +/- 1.76
+Episode length: 431.00 +/- 0.00
+New best mean reward!
+Eval num_timesteps=60000, episode_reward=-13.21 +/- 3.16
+Episode length: 431.00 +/- 0.00
+Eval num_timesteps=70000, episode_reward=-11.30 +/- 1.95
+Episode length: 431.00 +/- 0.00
+Eval num_timesteps=80000, episode_reward=-5.71 +/- 1.28
+Episode length: 431.00 +/- 0.00
+Eval num_timesteps=90000, episode_reward=-3.41 +/- 0.94
+Episode length: 431.00 +/- 0.00
+New best mean reward!
+Eval num_timesteps=100000, episode_reward=-13.08 +/- 0.30
+Episode length: 431.00 +/- 0.00
+Eval num_timesteps=110000, episode_reward=-16.10 +/- 0.34
+Episode length: 431.00 +/- 0.00
+Eval num_timesteps=120000, episode_reward=-3.08 +/- 0.93
+Episode length: 431.00 +/- 0.00
+New best mean reward!
+Eval num_timesteps=130000, episode_reward=11.63 +/- 13.52
+Episode length: 379.90 +/- 55.09
+New best mean reward!
+Eval num_timesteps=140000, episode_reward=-10.15 +/- 0.42
+Episode length: 431.00 +/- 0.00
+Eval num_timesteps=150000, episode_reward=-2.56 +/- 0.23
+Episode length: 431.00 +/- 0.00
+[done] 3d_A_ddqn_s2: 23.3 min | test success 0.100 steps 414.600 coverage 0.972 mean_uncertainty 0.305 defects_found 43.600 false_positives 9.400 miou 0.524 energy_used 0.727 return 1.920

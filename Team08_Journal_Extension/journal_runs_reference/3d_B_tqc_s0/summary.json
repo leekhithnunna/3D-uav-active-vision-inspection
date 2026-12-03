@@ -1,0 +1,25 @@
+{
+  "name": "3d_B_tqc_s0",
+  "world": "3d",
+  "agent": "B",
+  "algo": "tqc",
+  "tag": "",
+  "seed": 0,
+  "detector": "learned",
+  "steps": 60000,
+  "preset": "day",
+  "train_minutes": 17.01,
+  "wind": 1.0,
+  "stochastic": false,
+  "test": {
+    "success": 0.0,
+    "steps": 30.0,
+    "coverage": 0.0036231884057971024,
+    "mean_uncertainty": 0.9975305157899856,
+    "defects_found": 0.22,
+    "false_positives": 0.02,
+    "miou": 0.002373047941364348,
+    "energy_used": 0.11130434782608553,
+    "return": -2.935437907950036
+  }
+}

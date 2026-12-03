@@ -1,0 +1,30 @@
+{
+  "name": "2d_C_bcppo_s2",
+  "world": "2d",
+  "agent": "C",
+  "algo": "bcppo",
+  "tag": "",
+  "seed": 2,
+  "demo": null,
+  "detector": "learned",
+  "steps": 30000,
+  "preset": "day",
+  "train_minutes": 3.82,
+  "wind": 0.0,
+  "stochastic": true,
+  "test": {
+    "success": 1.0,
+    "steps": 32.8,
+    "coverage": 0.946875,
+    "mean_uncertainty": 0.28331516608595847,
+    "defects_found": 23.9,
+    "false_positives": 6.7,
+    "miou": 0.6625933289527893,
+    "energy_used": 0.8570000000000008,
+    "return": 71.18949674183126
+  },
+  "subagents": {
+    "A": "journal 2d A dqfd",
+    "B": "journal 2d B ppo"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "2d_flat_ppo_s0",
+  "world": "2d",
+  "agent": "flat",
+  "algo": "ppo",
+  "tag": "",
+  "seed": 0,
+  "demo": null,
+  "detector": "learned",
+  "steps": 150000,
+  "preset": "day",
+  "train_minutes": 2.54,
+  "wind": 0.0,
+  "stochastic": false,
+  "test": {
+    "success": 0.95,
+    "steps": 132.55,
+    "coverage": 0.9796875,
+    "mean_uncertainty": 0.31757534146308897,
+    "defects_found": 21.25,
+    "false_positives": 3.05,
+    "miou": 0.514787557721138,
+    "energy_used": 0.7343000000000006,
+    "return": 59.295951936399675
+  }
+}

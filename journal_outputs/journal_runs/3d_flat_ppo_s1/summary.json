@@ -1,0 +1,26 @@
+{
+  "name": "3d_flat_ppo_s1",
+  "world": "3d",
+  "agent": "flat",
+  "algo": "ppo",
+  "tag": "",
+  "seed": 1,
+  "demo": null,
+  "detector": "learned",
+  "steps": 150000,
+  "preset": "day",
+  "train_minutes": 15.18,
+  "wind": 0.0,
+  "stochastic": false,
+  "test": {
+    "success": 0.75,
+    "steps": 426.05,
+    "coverage": 0.8211956521739131,
+    "mean_uncertainty": 0.4094232842326164,
+    "defects_found": 36.6,
+    "false_positives": 6.9,
+    "miou": 0.4415528416633606,
+    "energy_used": 0.8997565217391326,
+    "return": 100.44502791915346
+  }
+}

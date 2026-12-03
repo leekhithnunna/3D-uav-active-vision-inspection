@@ -1,0 +1,59 @@
+Eval num_timesteps=10000, episode_reward=4.63 +/- 1.27
+Episode length: 192.80 +/- 1.83
+New best mean reward!
+Eval num_timesteps=20000, episode_reward=4.78 +/- 3.75
+Episode length: 185.60 +/- 13.02
+New best mean reward!
+Eval num_timesteps=30000, episode_reward=29.48 +/- 11.34
+Episode length: 98.00 +/- 24.05
+New best mean reward!
+Eval num_timesteps=40000, episode_reward=30.00 +/- 12.22
+Episode length: 107.20 +/- 50.89
+New best mean reward!
+Eval num_timesteps=50000, episode_reward=21.61 +/- 12.51
+Episode length: 150.70 +/- 50.40
+Eval num_timesteps=60000, episode_reward=26.54 +/- 11.85
+Episode length: 128.60 +/- 46.90
+Eval num_timesteps=70000, episode_reward=30.05 +/- 5.24
+Episode length: 121.60 +/- 31.92
+New best mean reward!
+Eval num_timesteps=80000, episode_reward=25.63 +/- 11.89
+Episode length: 127.20 +/- 46.68
+Eval num_timesteps=90000, episode_reward=21.24 +/- 10.43
+Episode length: 125.50 +/- 22.75
+Eval num_timesteps=100000, episode_reward=32.35 +/- 7.42
+Episode length: 107.50 +/- 44.98
+New best mean reward!
+Eval num_timesteps=110000, episode_reward=36.39 +/- 2.11
+Episode length: 82.70 +/- 11.60
+New best mean reward!
+Eval num_timesteps=120000, episode_reward=35.13 +/- 8.25
+Episode length: 81.40 +/- 23.04
+Eval num_timesteps=130000, episode_reward=37.28 +/- 0.87
+Episode length: 77.50 +/- 5.18
+New best mean reward!
+Eval num_timesteps=140000, episode_reward=32.71 +/- 7.74
+Episode length: 98.40 +/- 24.88
+Eval num_timesteps=150000, episode_reward=38.19 +/- 0.58
+Episode length: 72.30 +/- 4.03
+New best mean reward!
+Eval num_timesteps=160000, episode_reward=36.16 +/- 2.40
+Episode length: 84.90 +/- 14.46
+Eval num_timesteps=170000, episode_reward=38.59 +/- 0.35
+Episode length: 69.50 +/- 2.62
+New best mean reward!
+Eval num_timesteps=180000, episode_reward=35.96 +/- 0.65
+Episode length: 89.50 +/- 5.61
+Eval num_timesteps=190000, episode_reward=37.85 +/- 0.40
+Episode length: 73.40 +/- 3.29
+Eval num_timesteps=200000, episode_reward=38.12 +/- 1.70
+Episode length: 71.10 +/- 9.45
+training time 7.1 min
+policy                                          return   success     steps defects_f      miou energy_us
+double_dueling (end-sem)                        37.923     1.000    73.150    21.800     0.548     0.390
+DQN Part I (analytic)                           35.060     1.000    88.300    21.800     0.539     0.502
+raster_mid                                       6.202     0.000   199.000    20.950     0.500     1.000
+raster_low (dense)                              35.427     1.000   123.000    23.500     0.626     0.625
+over-estimation check (predicted max Q vs actual discounted return): {'q_pred_mean': 22.08888931274414, 'return_mean': 29.890503059929546, 'bias_mean': -7.801613747185402}
+
+All outputs in /home/claude/ref_runs/agentA_dd

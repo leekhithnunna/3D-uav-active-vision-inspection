@@ -1,0 +1,25 @@
+{
+  "name": "3d_A_dqn_s0",
+  "world": "3d",
+  "agent": "A",
+  "algo": "dqn",
+  "tag": "",
+  "seed": 0,
+  "detector": "learned",
+  "steps": 150000,
+  "preset": "day",
+  "train_minutes": 5.78,
+  "wind": 0.0,
+  "stochastic": false,
+  "test": {
+    "success": 0.0,
+    "steps": 431.0,
+    "coverage": 0.9009057971014492,
+    "mean_uncertainty": 0.3668783947825432,
+    "defects_found": 37.2,
+    "false_positives": 6.95,
+    "miou": 0.44253677427768706,
+    "energy_used": 0.5663072463768073,
+    "return": -4.017086922632202
+  }
+}

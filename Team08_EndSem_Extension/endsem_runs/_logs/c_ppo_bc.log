@@ -1,0 +1,56 @@
+behaviour cloning: 300 rule missions, 8334 decisions, refine share 0.31, imitation accuracy 0.68
+Eval num_timesteps=5000, episode_reward=69.51 +/- 5.60
+Episode length: 31.30 +/- 0.46
+New best mean reward!
+Eval num_timesteps=10000, episode_reward=66.33 +/- 3.81
+Episode length: 31.50 +/- 0.50
+Eval num_timesteps=15000, episode_reward=67.63 +/- 2.87
+Episode length: 31.10 +/- 0.54
+Eval num_timesteps=20000, episode_reward=69.10 +/- 4.88
+Episode length: 31.30 +/- 0.46
+Eval num_timesteps=25000, episode_reward=67.61 +/- 5.85
+Episode length: 31.70 +/- 0.46
+Eval num_timesteps=30000, episode_reward=67.80 +/- 5.43
+Episode length: 31.50 +/- 0.67
+Eval num_timesteps=35000, episode_reward=68.09 +/- 4.43
+Episode length: 32.00 +/- 0.45
+Eval num_timesteps=40000, episode_reward=70.62 +/- 6.30
+Episode length: 31.50 +/- 0.67
+New best mean reward!
+Eval num_timesteps=45000, episode_reward=72.45 +/- 2.08
+Episode length: 31.30 +/- 0.46
+New best mean reward!
+Eval num_timesteps=50000, episode_reward=71.93 +/- 4.00
+Episode length: 32.10 +/- 0.54
+Eval num_timesteps=55000, episode_reward=69.42 +/- 5.00
+Episode length: 31.60 +/- 0.49
+Eval num_timesteps=60000, episode_reward=69.09 +/- 4.16
+Episode length: 31.30 +/- 0.64
+Eval num_timesteps=65000, episode_reward=70.96 +/- 3.15
+Episode length: 31.30 +/- 0.64
+Eval num_timesteps=70000, episode_reward=70.03 +/- 2.11
+Episode length: 32.90 +/- 0.30
+Eval num_timesteps=75000, episode_reward=65.99 +/- 5.03
+Episode length: 32.80 +/- 0.60
+Eval num_timesteps=80000, episode_reward=69.31 +/- 2.53
+Episode length: 33.10 +/- 0.54
+Eval num_timesteps=85000, episode_reward=68.28 +/- 4.03
+Episode length: 33.90 +/- 0.54
+Eval num_timesteps=90000, episode_reward=66.93 +/- 5.76
+Episode length: 33.50 +/- 0.67
+Eval num_timesteps=95000, episode_reward=70.80 +/- 3.70
+Episode length: 33.80 +/- 0.98
+Eval num_timesteps=100000, episode_reward=66.97 +/- 2.38
+Episode length: 33.10 +/- 0.70
+training time 3.1 min
+policy                                          return   success     steps defects_f false_pos      miou energy_us
+PPO quality-aware, closed loop (end-sem)        67.099     0.950    31.500    23.000     1.950     0.599     0.906
+A2C Part I (scripted sub-agents)                61.899     1.000    17.200    21.500     2.150     0.528     0.517
+A2C Part I (+ learned A)                        67.230     1.000    29.850    22.950     2.050     0.589     0.844
+RuleSupervisor                                  69.928     1.000    27.900    23.250     2.250     0.638     0.912
+PPO quality-aware, closed loop (end-sem)     explore 0.94  refine 0.03  return 0.03
+A2C Part I (scripted sub-agents)             explore 0.94  refine 0.00  return 0.06
+A2C Part I (+ learned A)                     explore 0.97  refine 0.00  return 0.03
+RuleSupervisor                               explore 0.65  refine 0.32  return 0.04
+
+All outputs in /home/claude/ref_runs/c_ppo_bc

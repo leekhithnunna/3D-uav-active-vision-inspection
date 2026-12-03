@@ -1,0 +1,43 @@
+Eval num_timesteps=10000, episode_reward=4.16 +/- 0.58
+Episode length: 200.00 +/- 0.00
+New best mean reward!
+Eval num_timesteps=20000, episode_reward=5.29 +/- 1.50
+Episode length: 171.90 +/- 37.42
+New best mean reward!
+Eval num_timesteps=30000, episode_reward=5.07 +/- 2.85
+Episode length: 183.20 +/- 19.26
+Eval num_timesteps=40000, episode_reward=6.33 +/- 2.76
+Episode length: 169.60 +/- 29.51
+New best mean reward!
+Eval num_timesteps=50000, episode_reward=7.88 +/- 1.55
+Episode length: 125.40 +/- 16.44
+New best mean reward!
+Eval num_timesteps=60000, episode_reward=6.39 +/- 2.55
+Episode length: 142.50 +/- 28.92
+Eval num_timesteps=70000, episode_reward=6.57 +/- 3.43
+Episode length: 173.30 +/- 29.24
+Eval num_timesteps=80000, episode_reward=7.36 +/- 1.59
+Episode length: 174.80 +/- 29.12
+Eval num_timesteps=90000, episode_reward=9.89 +/- 1.06
+Episode length: 131.20 +/- 15.77
+New best mean reward!
+Eval num_timesteps=100000, episode_reward=-5.48 +/- 5.03
+Episode length: 174.30 +/- 35.91
+Eval num_timesteps=110000, episode_reward=3.28 +/- 3.33
+Episode length: 185.10 +/- 18.05
+Eval num_timesteps=120000, episode_reward=5.45 +/- 1.05
+Episode length: 192.60 +/- 5.73
+Eval num_timesteps=130000, episode_reward=2.60 +/- 11.26
+Episode length: 149.70 +/- 27.18
+Eval num_timesteps=140000, episode_reward=3.89 +/- 2.33
+Episode length: 185.20 +/- 12.54
+Eval num_timesteps=150000, episode_reward=-2.99 +/- 11.01
+Episode length: 197.40 +/- 0.92
+Eval num_timesteps=160000, episode_reward=3.09 +/- 0.89
+Episode length: 108.80 +/- 2.14
+Eval num_timesteps=170000, episode_reward=0.95 +/- 0.76
+Episode length: 176.70 +/- 12.52
+Eval num_timesteps=180000, episode_reward=2.65 +/- 4.50
+Episode length: 122.90 +/- 13.97
+Eval num_timesteps=190000, episode_reward=5.51 +/- 2.42
+Episode length: 166.60 +/- 31.82

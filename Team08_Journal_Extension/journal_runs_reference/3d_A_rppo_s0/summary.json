@@ -1,0 +1,25 @@
+{
+  "name": "3d_A_rppo_s0",
+  "world": "3d",
+  "agent": "A",
+  "algo": "rppo",
+  "tag": "",
+  "seed": 0,
+  "detector": "learned",
+  "steps": 150000,
+  "preset": "day",
+  "train_minutes": 16.42,
+  "wind": 0.0,
+  "stochastic": false,
+  "test": {
+    "success": 0.0,
+    "steps": 431.0,
+    "coverage": 0.9710144927536234,
+    "mean_uncertainty": 0.3072176933288574,
+    "defects_found": 43.45,
+    "false_positives": 8.1,
+    "miou": 0.5139018356800079,
+    "energy_used": 0.7518608695652211,
+    "return": -0.6797728946071028
+  }
+}

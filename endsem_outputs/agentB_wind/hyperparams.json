@@ -1,0 +1,22 @@
+{
+  "algo": "ppo",
+  "steps": 500000,
+  "wind": 1.0,
+  "eval_winds": "0,0.25,0.5,0.75,1.0",
+  "episodes": 200,
+  "seed": 0,
+  "lr": 0.0003,
+  "ent_coef": 0.0,
+  "n_envs": 8,
+  "net": "128,128",
+  "partB": "/content/uav-active-vision-inspection/For_Leekhith/agentB/best/best_model.zip",
+  "out": "/content/drive/MyDrive/RL_Project/endsem_outputs/agentB_wind",
+  "learning_rate": 0.0003,
+  "gamma": 0.99,
+  "clip_range": 0.2,
+  "n_steps": 256,
+  "batch_size": 256,
+  "n_epochs": 10,
+  "gae_lambda": 0.95,
+  "policy_kwargs": "{'net_arch': [128, 128]}"
+}

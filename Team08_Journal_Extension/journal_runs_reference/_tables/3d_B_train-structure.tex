@@ -1,0 +1,18 @@
+\begin{table}[t]
+\centering
+\small
+\caption{3D Agent B, train-structure, real-image uncertainty}
+\begin{tabular}{lcccc}
+\toprule
+Policy & success & steps & return & $p$ \\
+\midrule
+ppo & 0.910 $\pm$ 0.055 & 13.790 $\pm$ 1.310 & 3.969 $\pm$ 0.952 & 1.000 \\
+td3 & 0.910 $\pm$ 0.055 & 16.500 $\pm$ 1.140 & 4.000 $\pm$ 0.899 & 1.000 \\
+sac & 0.900 $\pm$ 0.055 & 17.550 $\pm$ 1.130 & 4.076 $\pm$ 0.802 & 1.000 \\
+ddpg & 0.240 $\pm$ 0.085 & 28.870 $\pm$ 0.450 & -1.450 $\pm$ 0.950 & <0.001 \\
+tqc & 0.000 $\pm$ 0.000 & 30.000 $\pm$ 0.000 & -2.935 $\pm$ 0.536 & <0.001 \\
+scripted approach (baseline) & 0.910 $\pm$ 0.055 & 13.950 $\pm$ 1.285 & 3.954 $\pm$ 0.958 & - \\
+wind-aware scripted (baseline) & 0.910 $\pm$ 0.055 & 13.440 $\pm$ 1.305 & 3.965 $\pm$ 0.957 & - \\
+\bottomrule
+\end{tabular}
+\end{table}

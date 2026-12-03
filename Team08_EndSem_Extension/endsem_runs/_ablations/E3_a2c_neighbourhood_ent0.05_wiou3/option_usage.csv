@@ -1,0 +1,5 @@
+policy,explore,refine,return
+"A2C quality-aware, closed loop (end-sem)",0.9728,0.0,0.0272
+A2C Part I (scripted sub-agents),0.9419,0.0,0.0581
+A2C Part I (+ learned A),0.9665,0.0,0.0335
+RuleSupervisor,0.6487,0.3154,0.0358

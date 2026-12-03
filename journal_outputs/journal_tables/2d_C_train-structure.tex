@@ -1,0 +1,16 @@
+\begin{table}[t]
+\centering
+\small
+\caption{2D Agent C, train-structure, real-image uncertainty}
+\begin{tabular}{lcccccccc}
+\toprule
+Policy & return & success & defects & FP & mIoU & energy & refine % & $p$ \\
+\midrule
+bcppo & 73.744 $\pm$ 5.603 & 1.000 $\pm$ 0.000 & 24.750 $\pm$ 1.855 & 7.100 $\pm$ 0.861 & 0.686 $\pm$ 0.051 & 0.805 $\pm$ 0.118 & 0.038 $\pm$ 0.063 & <0.001 \\
+ppo & 69.580 $\pm$ 4.223 & 0.833 $\pm$ 0.379 & 24.117 $\pm$ 3.033 & 6.883 $\pm$ 1.085 & 0.668 $\pm$ 0.088 & 0.805 $\pm$ 0.209 & 0.049 $\pm$ 0.023 & <0.001 \\
+a2c & 64.417 $\pm$ 23.869 & 0.383 $\pm$ 1.340 & 24.417 $\pm$ 3.594 & 7.017 $\pm$ 1.113 & 0.678 $\pm$ 0.096 & 0.893 $\pm$ 0.329 & 0.018 $\pm$ 0.034 & <0.001 \\
+dqn & 57.895 $\pm$ 2.587 & 1.000 $\pm$ 0.000 & 19.567 $\pm$ 0.916 & 5.533 $\pm$ 1.225 & 0.541 $\pm$ 0.018 & 0.583 $\pm$ 0.063 & 0.032 $\pm$ 0.067 & 0.007 \\
+RulePlus supervisor (baseline) & 52.251 $\pm$ 4.738 & 1.000 $\pm$ 0.000 & 17.900 $\pm$ 1.376 & 4.400 $\pm$ 0.500 & 0.480 $\pm$ 0.040 & 0.941 $\pm$ 0.010 & 0.315 $\pm$ 0.004 & - \\
+\bottomrule
+\end{tabular}
+\end{table}

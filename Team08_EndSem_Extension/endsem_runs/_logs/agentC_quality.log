@@ -1,0 +1,58 @@
+Eval num_timesteps=5000, episode_reward=55.90 +/- 3.39
+Episode length: 38.00 +/- 0.00
+New best mean reward!
+Eval num_timesteps=10000, episode_reward=58.61 +/- 3.01
+Episode length: 37.50 +/- 1.86
+New best mean reward!
+Eval num_timesteps=15000, episode_reward=57.95 +/- 4.06
+Episode length: 38.00 +/- 0.45
+Eval num_timesteps=20000, episode_reward=56.96 +/- 3.42
+Episode length: 37.30 +/- 2.79
+Eval num_timesteps=25000, episode_reward=57.35 +/- 3.74
+Episode length: 38.30 +/- 0.46
+Eval num_timesteps=30000, episode_reward=54.82 +/- 4.56
+Episode length: 37.60 +/- 1.28
+Eval num_timesteps=35000, episode_reward=55.73 +/- 4.33
+Episode length: 38.10 +/- 0.30
+Eval num_timesteps=40000, episode_reward=63.51 +/- 8.10
+Episode length: 33.90 +/- 1.92
+New best mean reward!
+Eval num_timesteps=45000, episode_reward=64.55 +/- 7.15
+Episode length: 36.20 +/- 1.40
+New best mean reward!
+Eval num_timesteps=50000, episode_reward=69.56 +/- 4.41
+Episode length: 31.80 +/- 1.17
+New best mean reward!
+Eval num_timesteps=55000, episode_reward=66.62 +/- 6.63
+Episode length: 34.00 +/- 1.00
+Eval num_timesteps=60000, episode_reward=70.88 +/- 2.52
+Episode length: 27.00 +/- 1.10
+New best mean reward!
+Eval num_timesteps=65000, episode_reward=65.86 +/- 5.82
+Episode length: 33.00 +/- 1.41
+Eval num_timesteps=70000, episode_reward=69.47 +/- 4.50
+Episode length: 33.70 +/- 0.90
+Eval num_timesteps=75000, episode_reward=68.00 +/- 5.74
+Episode length: 28.00 +/- 0.63
+Eval num_timesteps=80000, episode_reward=67.20 +/- 3.68
+Episode length: 32.90 +/- 0.94
+Eval num_timesteps=85000, episode_reward=66.90 +/- 3.86
+Episode length: 30.00 +/- 1.41
+Eval num_timesteps=90000, episode_reward=66.32 +/- 4.08
+Episode length: 26.90 +/- 1.04
+Eval num_timesteps=95000, episode_reward=69.26 +/- 5.25
+Episode length: 28.80 +/- 1.08
+Eval num_timesteps=100000, episode_reward=70.65 +/- 3.89
+Episode length: 31.00 +/- 1.10
+training time 3.3 min
+policy                                          return   success     steps defects_f false_pos      miou energy_us
+A2C quality-aware, closed loop (end-sem)        67.084     1.000    27.600    22.950     2.050     0.585     0.791
+A2C Part I (scripted sub-agents)                61.899     1.000    17.200    21.500     2.150     0.528     0.517
+A2C Part I (+ learned A)                        67.230     1.000    29.850    22.950     2.050     0.589     0.844
+RuleSupervisor                                  70.007     1.000    32.050    23.550     1.700     0.623     0.925
+A2C quality-aware, closed loop (end-sem)     explore 0.96  refine 0.00  return 0.04
+A2C Part I (scripted sub-agents)             explore 0.94  refine 0.00  return 0.06
+A2C Part I (+ learned A)                     explore 0.97  refine 0.00  return 0.03
+RuleSupervisor                               explore 0.65  refine 0.32  return 0.03
+
+All outputs in /home/claude/ref_runs/agentC_quality

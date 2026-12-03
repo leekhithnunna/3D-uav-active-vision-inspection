@@ -1,0 +1,7 @@
+attempt,success,return,steps,energy_used,defects_found,miou
+"Part I DQN, 500k steps on real images",0.25,15.272,151.6,0.909,21.6,0.523
+E2a threshold curriculum 0.36->0.282 (stopped at 160k),0.0,9.188,130.5,1.002,15.45,0.353
+E2b size curriculum 4x8->6x12->8x16 (stopped at 130k),0.0,5.644,191.45,1.0,18.15,0.424
+"E2c demonstrations, TD loss only",0.0,2.861,194.95,1.0,13.45,0.325
+E2d DQfD: demonstrations + large-margin loss,1.0,33.771,123.1,0.626,24.2,0.668
+dense raster (demonstrator),1.0,33.771,123.1,0.626,24.2,0.668

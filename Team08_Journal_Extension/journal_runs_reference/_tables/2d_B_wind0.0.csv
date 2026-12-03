@@ -1,0 +1,7 @@
+policy,kind,n_seeds,n_episodes,success,success_ci,steps,steps_ci,ret,ret_ci,ci_over,IQM_success,p_vs_best_baseline,best_baseline
+ddpg,RL,1,100,1.0,0.0,10.58,1.0851249999999997,5.27549049498979,0.030689275317097753,ep,1.0,1.0,scripted approach
+ppo,RL,1,100,1.0,0.0,3.8,0.13000000000000012,5.3621719995327295,0.025506721110548636,ep,1.0,1.0,scripted approach
+sac,RL,1,100,1.0,0.0,6.35,0.3849999999999998,5.328462343320716,0.025585122661985427,ep,1.0,1.0,scripted approach
+td3,RL,1,100,1.0,0.0,3.98,0.14500000000000002,5.355068979291246,0.025426816828549192,ep,1.0,1.0,scripted approach
+scripted approach,baseline,1,100,1.0,0.0,3.56,0.125,5.365597853306681,0.025624130921671817,ep,1.0,,scripted approach
+wind-aware scripted,baseline,1,100,1.0,0.0,3.56,0.125,5.365597853306681,0.025624130921671817,ep,1.0,,scripted approach

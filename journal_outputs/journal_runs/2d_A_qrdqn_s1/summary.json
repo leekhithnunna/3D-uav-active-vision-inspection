@@ -1,0 +1,26 @@
+{
+  "name": "2d_A_qrdqn_s1",
+  "world": "2d",
+  "agent": "A",
+  "algo": "qrdqn",
+  "tag": "",
+  "seed": 1,
+  "demo": null,
+  "detector": "learned",
+  "steps": 150000,
+  "preset": "day",
+  "train_minutes": 16.87,
+  "wind": 0.0,
+  "stochastic": false,
+  "test": {
+    "success": 0.05,
+    "steps": 172.9,
+    "coverage": 0.989453125,
+    "mean_uncertainty": 0.31871494799852373,
+    "defects_found": 20.55,
+    "false_positives": 3.7,
+    "miou": 0.5017461135983468,
+    "energy_used": 0.9777500000000007,
+    "return": 9.987448257528227
+  }
+}

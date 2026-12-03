@@ -1,0 +1,57 @@
+demonstrations: 100 raster_low missions, 12320 transitions, success 1.00
+pre-trained on demonstrations for 30000 gradient steps
+Eval num_timesteps=10000, episode_reward=33.69 +/- 0.27
+Episode length: 123.20 +/- 0.60
+New best mean reward!
+Eval num_timesteps=20000, episode_reward=33.73 +/- 0.40
+Episode length: 123.40 +/- 0.80
+New best mean reward!
+Eval num_timesteps=30000, episode_reward=33.80 +/- 0.48
+Episode length: 124.00 +/- 1.67
+New best mean reward!
+Eval num_timesteps=40000, episode_reward=33.61 +/- 0.45
+Episode length: 123.60 +/- 0.66
+Eval num_timesteps=50000, episode_reward=33.60 +/- 0.42
+Episode length: 123.80 +/- 1.25
+Eval num_timesteps=60000, episode_reward=33.65 +/- 0.39
+Episode length: 123.70 +/- 1.55
+Eval num_timesteps=70000, episode_reward=33.86 +/- 0.29
+Episode length: 123.20 +/- 0.60
+New best mean reward!
+Eval num_timesteps=80000, episode_reward=33.78 +/- 0.37
+Episode length: 123.20 +/- 0.60
+Eval num_timesteps=90000, episode_reward=31.46 +/- 6.66
+Episode length: 131.10 +/- 22.35
+Eval num_timesteps=100000, episode_reward=33.68 +/- 0.44
+Episode length: 123.20 +/- 0.40
+Eval num_timesteps=110000, episode_reward=31.55 +/- 6.69
+Episode length: 130.50 +/- 22.17
+Eval num_timesteps=120000, episode_reward=33.76 +/- 0.41
+Episode length: 123.30 +/- 0.90
+Eval num_timesteps=130000, episode_reward=33.70 +/- 0.32
+Episode length: 123.50 +/- 1.02
+Eval num_timesteps=140000, episode_reward=33.86 +/- 0.40
+Episode length: 123.30 +/- 0.90
+Eval num_timesteps=150000, episode_reward=33.61 +/- 0.38
+Episode length: 123.60 +/- 0.92
+Eval num_timesteps=160000, episode_reward=33.89 +/- 0.45
+Episode length: 123.00 +/- 0.00
+New best mean reward!
+Eval num_timesteps=170000, episode_reward=33.91 +/- 0.26
+Episode length: 123.00 +/- 0.00
+New best mean reward!
+Eval num_timesteps=180000, episode_reward=33.68 +/- 0.29
+Episode length: 123.50 +/- 0.81
+Eval num_timesteps=190000, episode_reward=33.71 +/- 0.46
+Episode length: 123.30 +/- 0.90
+Eval num_timesteps=200000, episode_reward=33.86 +/- 0.50
+Episode length: 123.40 +/- 0.80
+training time 6.1 min
+policy                                          return   success     steps defects_f      miou energy_us
+double (end-sem)                                33.771     1.000   123.100    24.200     0.668     0.626
+DQN Part I (real images, 500k steps)            15.272     0.250   151.600    21.600     0.523     0.909
+raster_mid                                       8.805     0.050   191.450    21.200     0.494     0.962
+raster_low (dense)                              33.771     1.000   123.100    24.200     0.668     0.626
+over-estimation check (predicted max Q vs actual discounted return): {'q_pred_mean': 22.456426239013673, 'return_mean': 21.400813501643395, 'bias_mean': 1.0556127373702744}
+
+All outputs in /home/claude/ref_runs/agentA_dqfd

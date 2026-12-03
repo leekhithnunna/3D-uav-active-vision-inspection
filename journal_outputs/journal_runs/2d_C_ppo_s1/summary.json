@@ -1,0 +1,30 @@
+{
+  "name": "2d_C_ppo_s1",
+  "world": "2d",
+  "agent": "C",
+  "algo": "ppo",
+  "tag": "",
+  "seed": 1,
+  "demo": null,
+  "detector": "learned",
+  "steps": 30000,
+  "preset": "day",
+  "train_minutes": 4.18,
+  "wind": 0.0,
+  "stochastic": true,
+  "test": {
+    "success": 0.8,
+    "steps": 31.15,
+    "coverage": 0.97265625,
+    "mean_uncertainty": 0.26293508112430575,
+    "defects_found": 24.5,
+    "false_positives": 7.0,
+    "miou": 0.6791635140776634,
+    "energy_used": 0.8085000000000008,
+    "return": 70.35614524823423
+  },
+  "subagents": {
+    "A": "journal 2d A dqfd",
+    "B": "journal 2d B ppo"
+  }
+}

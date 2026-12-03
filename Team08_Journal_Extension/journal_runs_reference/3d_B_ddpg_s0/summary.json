@@ -1,0 +1,26 @@
+{
+  "name": "3d_B_ddpg_s0",
+  "world": "3d",
+  "agent": "B",
+  "algo": "ddpg",
+  "tag": "",
+  "seed": 0,
+  "demo": null,
+  "detector": "learned",
+  "steps": 60000,
+  "preset": "day",
+  "train_minutes": 5.16,
+  "wind": 1.0,
+  "stochastic": false,
+  "test": {
+    "success": 0.24,
+    "steps": 28.87,
+    "coverage": 0.0036231884057971024,
+    "mean_uncertainty": 0.9973625075817109,
+    "defects_found": 0.22,
+    "false_positives": 0.03,
+    "miou": 0.0027686762483790516,
+    "energy_used": 0.10711188405796966,
+    "return": -1.4496400562283815
+  }
+}

@@ -1,0 +1,41 @@
+Eval num_timesteps=5000, episode_reward=55.93 +/- 5.13
+Episode length: 37.90 +/- 1.37
+New best mean reward!
+Eval num_timesteps=10000, episode_reward=54.49 +/- 3.73
+Episode length: 37.90 +/- 0.30
+Eval num_timesteps=15000, episode_reward=67.11 +/- 5.89
+Episode length: 34.00 +/- 1.61
+New best mean reward!
+Eval num_timesteps=20000, episode_reward=67.20 +/- 5.62
+Episode length: 30.90 +/- 1.70
+New best mean reward!
+Eval num_timesteps=25000, episode_reward=62.61 +/- 7.88
+Episode length: 35.10 +/- 1.87
+Eval num_timesteps=30000, episode_reward=63.61 +/- 10.24
+Episode length: 35.10 +/- 1.45
+Eval num_timesteps=35000, episode_reward=65.98 +/- 6.90
+Episode length: 31.80 +/- 2.68
+Eval num_timesteps=40000, episode_reward=62.48 +/- 8.77
+Episode length: 36.60 +/- 1.43
+Eval num_timesteps=45000, episode_reward=66.32 +/- 8.13
+Episode length: 30.80 +/- 3.19
+Eval num_timesteps=50000, episode_reward=69.07 +/- 4.85
+Episode length: 30.40 +/- 2.11
+New best mean reward!
+Eval num_timesteps=55000, episode_reward=68.76 +/- 4.40
+Episode length: 31.20 +/- 1.89
+Eval num_timesteps=60000, episode_reward=69.40 +/- 5.49
+Episode length: 30.70 +/- 1.49
+New best mean reward!
+training time 2.9 min
+policy                                          return   success     steps defects_f false_pos      miou energy_us
+A2C quality-aware, closed loop (end-sem)        67.239     0.950    31.650    23.050     2.000     0.600     0.906
+A2C Part I (scripted sub-agents)                61.899     1.000    17.200    21.500     2.150     0.528     0.517
+A2C Part I (+ learned A)                        67.230     1.000    29.850    22.950     2.050     0.589     0.844
+RuleSupervisor                                  69.928     1.000    27.900    23.250     2.250     0.638     0.912
+A2C quality-aware, closed loop (end-sem)     explore 0.94  refine 0.03  return 0.03
+A2C Part I (scripted sub-agents)             explore 0.94  refine 0.00  return 0.06
+A2C Part I (+ learned A)                     explore 0.97  refine 0.00  return 0.03
+RuleSupervisor                               explore 0.65  refine 0.32  return 0.04
+
+All outputs in /home/claude/ref_runs/c_r2_e01_w15

@@ -1,0 +1,26 @@
+{
+  "name": "3d_B_td3_s2",
+  "world": "3d",
+  "agent": "B",
+  "algo": "td3",
+  "tag": "",
+  "seed": 2,
+  "demo": null,
+  "detector": "learned",
+  "steps": 60000,
+  "preset": "day",
+  "train_minutes": 16.37,
+  "wind": 1.0,
+  "stochastic": false,
+  "test": {
+    "success": 0.88,
+    "steps": 15.56,
+    "coverage": 0.0036231884057971024,
+    "mean_uncertainty": 0.9972926253080368,
+    "defects_found": 0.23,
+    "false_positives": 0.07,
+    "miou": 0.0029592576366849243,
+    "energy_used": 0.05772985507246306,
+    "return": 3.723136361705838
+  }
+}

@@ -1,0 +1,39 @@
+[size curriculum] step 0: bridge sizes [(4, 8)]
+Eval num_timesteps=10000, episode_reward=-1.00 +/- 1.45
+Episode length: 196.40 +/- 10.80
+New best mean reward!
+Eval num_timesteps=20000, episode_reward=-4.76 +/- 1.59
+Episode length: 167.90 +/- 23.05
+Eval num_timesteps=30000, episode_reward=-6.89 +/- 0.69
+Episode length: 200.00 +/- 0.00
+Eval num_timesteps=40000, episode_reward=-5.55 +/- 2.07
+Episode length: 200.00 +/- 0.00
+Eval num_timesteps=50000, episode_reward=-5.32 +/- 2.38
+Episode length: 183.10 +/- 8.34
+Eval num_timesteps=60000, episode_reward=-1.99 +/- 1.06
+Episode length: 198.40 +/- 3.17
+[size curriculum] step 60000: bridge sizes [(4, 8), (6, 12)]
+Eval num_timesteps=70000, episode_reward=-5.10 +/- 7.52
+Episode length: 199.20 +/- 0.75
+Eval num_timesteps=80000, episode_reward=1.82 +/- 3.13
+Episode length: 196.10 +/- 2.47
+New best mean reward!
+Eval num_timesteps=90000, episode_reward=-1.55 +/- 1.54
+Episode length: 196.70 +/- 4.65
+Eval num_timesteps=100000, episode_reward=1.89 +/- 3.28
+Episode length: 198.60 +/- 0.92
+New best mean reward!
+Eval num_timesteps=110000, episode_reward=3.61 +/- 2.93
+Episode length: 145.50 +/- 25.52
+New best mean reward!
+Eval num_timesteps=120000, episode_reward=-5.32 +/- 1.27
+Episode length: 199.00 +/- 0.00
+[size curriculum] step 120000: bridge sizes [(6, 12), (8, 16)]
+Eval num_timesteps=130000, episode_reward=-6.33 +/- 1.98
+Episode length: 198.00 +/- 3.00
+Eval num_timesteps=140000, episode_reward=5.77 +/- 1.86
+Episode length: 196.40 +/- 6.25
+New best mean reward!
+Eval num_timesteps=150000, episode_reward=6.42 +/- 1.32
+Episode length: 184.00 +/- 14.79
+New best mean reward!

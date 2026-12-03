@@ -1,0 +1,38 @@
+behaviour cloning: 40 teacher missions, 4298 decisions
+Eval num_timesteps=10000, episode_reward=38.65 +/- 7.37
+Episode length: 137.40 +/- 31.15
+New best mean reward!
+Eval num_timesteps=20000, episode_reward=32.13 +/- 11.75
+Episode length: 184.80 +/- 17.93
+Eval num_timesteps=30000, episode_reward=22.94 +/- 9.49
+Episode length: 198.70 +/- 0.64
+Eval num_timesteps=40000, episode_reward=24.67 +/- 11.20
+Episode length: 193.00 +/- 10.46
+Eval num_timesteps=50000, episode_reward=34.09 +/- 17.01
+Episode length: 165.60 +/- 23.78
+Eval num_timesteps=60000, episode_reward=40.41 +/- 10.28
+Episode length: 179.50 +/- 21.83
+New best mean reward!
+Eval num_timesteps=70000, episode_reward=52.27 +/- 12.06
+Episode length: 160.20 +/- 24.35
+New best mean reward!
+Eval num_timesteps=80000, episode_reward=57.51 +/- 11.47
+Episode length: 165.20 +/- 16.85
+New best mean reward!
+Eval num_timesteps=90000, episode_reward=56.36 +/- 6.86
+Episode length: 149.10 +/- 19.26
+Eval num_timesteps=100000, episode_reward=58.49 +/- 4.82
+Episode length: 133.90 +/- 9.19
+New best mean reward!
+Eval num_timesteps=110000, episode_reward=55.22 +/- 9.54
+Episode length: 147.60 +/- 27.58
+Eval num_timesteps=120000, episode_reward=63.32 +/- 7.44
+Episode length: 118.10 +/- 21.29
+New best mean reward!
+Eval num_timesteps=130000, episode_reward=61.28 +/- 6.78
+Episode length: 142.50 +/- 28.47
+Eval num_timesteps=140000, episode_reward=60.81 +/- 5.54
+Episode length: 138.60 +/- 31.60
+Eval num_timesteps=150000, episode_reward=56.19 +/- 10.82
+Episode length: 134.30 +/- 15.44
+[done] 2d_flat_bcppo_s0: 2.5 min | test success 1.000 steps 115.950 coverage 0.985 mean_uncertainty 0.314 defects_found 21.550 false_positives 2.900 miou 0.520 energy_used 0.630 return 61.083

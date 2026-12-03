@@ -1,0 +1,153 @@
+Eval num_timesteps=10000, episode_reward=-1.74 +/- 1.51
+Episode length: 29.58 +/- 2.08
+New best mean reward!
+Eval num_timesteps=20000, episode_reward=-2.05 +/- 0.18
+Episode length: 30.00 +/- 0.00
+Eval num_timesteps=30000, episode_reward=-1.88 +/- 1.07
+Episode length: 29.74 +/- 1.82
+Eval num_timesteps=40000, episode_reward=-1.74 +/- 1.50
+Episode length: 29.68 +/- 1.76
+Eval num_timesteps=50000, episode_reward=-2.02 +/- 0.17
+Episode length: 30.00 +/- 0.00
+Eval num_timesteps=60000, episode_reward=-2.04 +/- 0.22
+Episode length: 30.00 +/- 0.00
+Eval num_timesteps=70000, episode_reward=-1.66 +/- 1.43
+Episode length: 29.84 +/- 0.99
+New best mean reward!
+Eval num_timesteps=80000, episode_reward=-1.92 +/- 0.23
+Episode length: 30.00 +/- 0.00
+Eval num_timesteps=90000, episode_reward=-1.75 +/- 1.06
+Episode length: 29.54 +/- 3.22
+Eval num_timesteps=100000, episode_reward=-1.24 +/- 1.99
+Episode length: 28.54 +/- 5.05
+New best mean reward!
+Eval num_timesteps=110000, episode_reward=-0.30 +/- 2.94
+Episode length: 26.86 +/- 6.75
+New best mean reward!
+Eval num_timesteps=120000, episode_reward=-0.59 +/- 2.71
+Episode length: 27.58 +/- 6.11
+Eval num_timesteps=130000, episode_reward=-0.31 +/- 2.89
+Episode length: 28.04 +/- 5.09
+Eval num_timesteps=140000, episode_reward=0.86 +/- 3.52
+Episode length: 26.06 +/- 6.93
+New best mean reward!
+Eval num_timesteps=150000, episode_reward=1.28 +/- 3.65
+Episode length: 23.44 +/- 8.49
+New best mean reward!
+Eval num_timesteps=160000, episode_reward=1.38 +/- 3.61
+Episode length: 25.24 +/- 7.36
+New best mean reward!
+Eval num_timesteps=170000, episode_reward=0.88 +/- 3.50
+Episode length: 25.26 +/- 7.24
+Eval num_timesteps=180000, episode_reward=1.40 +/- 3.63
+Episode length: 23.52 +/- 8.77
+New best mean reward!
+Eval num_timesteps=190000, episode_reward=3.21 +/- 3.47
+Episode length: 18.08 +/- 9.47
+New best mean reward!
+Eval num_timesteps=200000, episode_reward=2.75 +/- 3.58
+Episode length: 19.80 +/- 9.11
+Eval num_timesteps=210000, episode_reward=1.28 +/- 3.59
+Episode length: 23.76 +/- 8.76
+Eval num_timesteps=220000, episode_reward=1.70 +/- 3.68
+Episode length: 24.00 +/- 7.97
+Eval num_timesteps=230000, episode_reward=4.67 +/- 2.36
+Episode length: 17.72 +/- 8.01
+New best mean reward!
+Eval num_timesteps=240000, episode_reward=4.90 +/- 2.25
+Episode length: 13.96 +/- 7.97
+New best mean reward!
+Eval num_timesteps=250000, episode_reward=4.53 +/- 2.57
+Episode length: 14.94 +/- 8.62
+Eval num_timesteps=260000, episode_reward=5.51 +/- 1.08
+Episode length: 10.68 +/- 6.37
+New best mean reward!
+Eval num_timesteps=270000, episode_reward=5.22 +/- 1.77
+Episode length: 9.78 +/- 7.01
+Eval num_timesteps=280000, episode_reward=5.63 +/- 0.16
+Episode length: 8.72 +/- 4.72
+New best mean reward!
+Eval num_timesteps=290000, episode_reward=5.61 +/- 0.14
+Episode length: 10.34 +/- 4.64
+Eval num_timesteps=300000, episode_reward=5.06 +/- 2.03
+Episode length: 10.24 +/- 7.44
+Eval num_timesteps=310000, episode_reward=5.51 +/- 1.04
+Episode length: 8.70 +/- 5.17
+Eval num_timesteps=320000, episode_reward=5.67 +/- 0.14
+Episode length: 7.80 +/- 4.51
+New best mean reward!
+Eval num_timesteps=330000, episode_reward=5.49 +/- 1.07
+Episode length: 7.52 +/- 4.77
+Eval num_timesteps=340000, episode_reward=5.64 +/- 0.15
+Episode length: 6.74 +/- 3.55
+Eval num_timesteps=350000, episode_reward=5.49 +/- 1.08
+Episode length: 7.36 +/- 4.88
+Eval num_timesteps=360000, episode_reward=5.34 +/- 1.50
+Episode length: 8.56 +/- 5.61
+Eval num_timesteps=370000, episode_reward=5.50 +/- 1.10
+Episode length: 6.78 +/- 3.79
+Eval num_timesteps=380000, episode_reward=5.38 +/- 1.47
+Episode length: 7.38 +/- 5.78
+Eval num_timesteps=390000, episode_reward=5.51 +/- 1.02
+Episode length: 7.58 +/- 4.41
+Eval num_timesteps=400000, episode_reward=5.42 +/- 1.49
+Episode length: 7.62 +/- 5.04
+Eval num_timesteps=410000, episode_reward=5.49 +/- 1.04
+Episode length: 7.80 +/- 5.49
+Eval num_timesteps=420000, episode_reward=5.53 +/- 1.08
+Episode length: 7.46 +/- 5.62
+Eval num_timesteps=430000, episode_reward=5.70 +/- 0.18
+Episode length: 7.86 +/- 4.24
+New best mean reward!
+Eval num_timesteps=440000, episode_reward=5.64 +/- 0.19
+Episode length: 7.52 +/- 3.70
+Eval num_timesteps=450000, episode_reward=5.68 +/- 0.15
+Episode length: 6.96 +/- 2.52
+Eval num_timesteps=460000, episode_reward=5.69 +/- 0.17
+Episode length: 7.46 +/- 4.16
+Eval num_timesteps=470000, episode_reward=5.62 +/- 0.14
+Episode length: 6.80 +/- 2.71
+Eval num_timesteps=480000, episode_reward=5.67 +/- 0.15
+Episode length: 7.12 +/- 3.97
+Eval num_timesteps=490000, episode_reward=5.52 +/- 1.08
+Episode length: 8.70 +/- 6.44
+Eval num_timesteps=500000, episode_reward=5.67 +/- 0.16
+Episode length: 7.68 +/- 4.34
+training time 10.0 min
+
+=== wind strength 0.0 ===
+policy                                          return   success     steps energy_us
+PPO wind-robust (end-sem)                        5.674     1.000     3.775     0.030
+PPO Part I (no wind training)                    5.679     1.000     3.590     0.029
+scripted ApproachRefiner                         5.681     1.000     3.545     0.028
+WindAwareApproach (hand-tuned)                   5.681     1.000     3.545     0.028
+
+=== wind strength 0.25 ===
+policy                                          return   success     steps energy_us
+PPO wind-robust (end-sem)                        5.685     1.000     5.485     0.044
+PPO Part I (no wind training)                   -1.753     0.010    29.835     0.239
+scripted ApproachRefiner                         5.679     1.000     5.305     0.042
+WindAwareApproach (hand-tuned)                   5.687     1.000     5.270     0.042
+
+=== wind strength 0.5 ===
+policy                                          return   success     steps energy_us
+PPO wind-robust (end-sem)                        5.666     1.000     6.410     0.051
+PPO Part I (no wind training)                    0.063     0.260    25.895     0.207
+scripted ApproachRefiner                         5.648     1.000     6.655     0.053
+WindAwareApproach (hand-tuned)                   5.667     1.000     6.110     0.049
+
+=== wind strength 0.75 ===
+policy                                          return   success     steps energy_us
+PPO wind-robust (end-sem)                        5.583     0.995     8.890     0.071
+PPO Part I (no wind training)                    0.838     0.370    24.670     0.197
+scripted ApproachRefiner                         5.011     0.925    13.825     0.111
+WindAwareApproach (hand-tuned)                   5.584     0.995     8.645     0.069
+
+=== wind strength 1.0 ===
+policy                                          return   success     steps energy_us
+PPO wind-robust (end-sem)                        4.012     0.795    16.030     0.128
+PPO Part I (no wind training)                   -0.150     0.245    26.985     0.216
+scripted ApproachRefiner                         1.249     0.425    24.265     0.194
+WindAwareApproach (hand-tuned)                   4.384     0.845    14.945     0.120
+
+All outputs in /home/claude/ref_runs/agentB_wind

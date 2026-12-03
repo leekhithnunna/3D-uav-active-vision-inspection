@@ -1,0 +1,18 @@
+\begin{table}[t]
+\centering
+\small
+\caption{3D Agent A, unseen:pier_wall, real-image uncertainty}
+\begin{tabular}{lccccccc}
+\toprule
+Policy & success & steps & energy & defects & mIoU & return & $p$ \\
+\midrule
+ppo & 0.000 $\pm$ 0.000 & 400.000 $\pm$ 0.000 & 0.958 $\pm$ 0.032 & 22.467 $\pm$ 21.919 & 0.348 $\pm$ 0.348 & -7.422 $\pm$ 15.388 & <0.001 \\
+ddqn & 0.000 $\pm$ 0.000 & 400.000 $\pm$ 0.000 & 0.838 $\pm$ 0.038 & 15.533 $\pm$ 18.121 & 0.240 $\pm$ 0.307 & -12.865 $\pm$ 12.893 & <0.001 \\
+qrdqn & 0.000 $\pm$ 0.000 & 400.000 $\pm$ 0.000 & 0.933 $\pm$ 0.148 & 12.200 $\pm$ 19.171 & 0.184 $\pm$ 0.307 & -13.995 $\pm$ 14.345 & <0.001 \\
+dqfd & 0.000 $\pm$ 0.000 & 400.000 $\pm$ 0.000 & 0.775 $\pm$ 0.366 & 15.200 $\pm$ 9.440 & 0.217 $\pm$ 0.152 & -16.289 $\pm$ 30.264 & <0.001 \\
+dqn & 0.000 $\pm$ 0.000 & 400.000 $\pm$ 0.000 & 0.810 $\pm$ 0.594 & 10.533 $\pm$ 21.063 & 0.157 $\pm$ 0.321 & -16.575 $\pm$ 12.424 & <0.001 \\
+NBV info-gain planner (baseline) & 1.000 $\pm$ 0.000 & 175.800 $\pm$ 10.800 & 0.352 $\pm$ 0.021 & 33.800 $\pm$ 4.200 & 0.526 $\pm$ 0.085 & 36.892 $\pm$ 0.680 & - \\
+CPP coverage planner (baseline) & 1.000 $\pm$ 0.000 & 212.400 $\pm$ 0.400 & 0.500 $\pm$ 0.001 & 35.400 $\pm$ 2.100 & 0.594 $\pm$ 0.046 & 33.692 $\pm$ 0.114 & - \\
+\bottomrule
+\end{tabular}
+\end{table}

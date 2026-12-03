@@ -1,0 +1,35 @@
+sub-agents inside the options: {'A': 'journal 3d A dqfd', 'B': 'journal 3d B td3'}
+Eval num_timesteps=2000, episode_reward=29.60 +/- 27.22
+Episode length: 7.60 +/- 5.55
+New best mean reward!
+Eval num_timesteps=4000, episode_reward=93.47 +/- 55.50
+Episode length: 38.90 +/- 32.86
+New best mean reward!
+Eval num_timesteps=6000, episode_reward=39.06 +/- 27.37
+Episode length: 52.90 +/- 27.02
+Eval num_timesteps=8000, episode_reward=129.28 +/- 33.00
+Episode length: 62.50 +/- 21.14
+New best mean reward!
+Eval num_timesteps=10000, episode_reward=115.99 +/- 28.46
+Episode length: 54.80 +/- 21.94
+Eval num_timesteps=12000, episode_reward=105.32 +/- 49.94
+Episode length: 40.60 +/- 25.59
+Eval num_timesteps=14000, episode_reward=91.38 +/- 51.81
+Episode length: 47.60 +/- 34.36
+Eval num_timesteps=16000, episode_reward=64.29 +/- 51.44
+Episode length: 31.50 +/- 26.42
+Eval num_timesteps=18000, episode_reward=94.12 +/- 55.04
+Episode length: 41.00 +/- 32.59
+Eval num_timesteps=20000, episode_reward=91.21 +/- 55.16
+Episode length: 31.10 +/- 23.56
+Eval num_timesteps=22000, episode_reward=96.23 +/- 50.32
+Episode length: 48.30 +/- 31.77
+Eval num_timesteps=24000, episode_reward=113.94 +/- 43.06
+Episode length: 45.60 +/- 23.22
+Eval num_timesteps=26000, episode_reward=110.11 +/- 22.72
+Episode length: 49.10 +/- 22.42
+Eval num_timesteps=28000, episode_reward=90.99 +/- 46.49
+Episode length: 28.40 +/- 20.24
+Eval num_timesteps=30000, episode_reward=90.88 +/- 59.11
+Episode length: 45.40 +/- 25.31
+[done] 3d_C_dqn_s0: 2.4 min | test success 1.000 steps 46.100 coverage 0.790 mean_uncertainty 0.435 defects_found 35.200 false_positives 7.500 miou 0.423 energy_used 0.404 return 103.360

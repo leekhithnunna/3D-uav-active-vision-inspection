@@ -1,0 +1,26 @@
+{
+  "name": "2d_A_dqfd_s1",
+  "world": "2d",
+  "agent": "A",
+  "algo": "dqfd",
+  "tag": "",
+  "seed": 1,
+  "demo": "raster",
+  "detector": "learned",
+  "steps": 150000,
+  "preset": "day",
+  "train_minutes": 17.09,
+  "wind": 0.0,
+  "stochastic": false,
+  "test": {
+    "success": 1.0,
+    "steps": 123.8,
+    "coverage": 0.959375,
+    "mean_uncertainty": 0.27129881381988524,
+    "defects_found": 24.45,
+    "false_positives": 7.1,
+    "miou": 0.678418880701065,
+    "energy_used": 0.6290000000000004,
+    "return": 33.53480119499189
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "2d_flat_bcppo_s2",
+  "world": "2d",
+  "agent": "flat",
+  "algo": "bcppo",
+  "tag": "",
+  "seed": 2,
+  "demo": null,
+  "detector": "learned",
+  "steps": 150000,
+  "preset": "day",
+  "train_minutes": 8.22,
+  "wind": 0.0,
+  "stochastic": false,
+  "test": {
+    "success": 0.85,
+    "steps": 168.15,
+    "coverage": 0.978125,
+    "mean_uncertainty": 0.32344924509525297,
+    "defects_found": 21.15,
+    "false_positives": 2.7,
+    "miou": 0.5020874440670013,
+    "energy_used": 0.8979500000000009,
+    "return": 57.077501478337865
+  }
+}

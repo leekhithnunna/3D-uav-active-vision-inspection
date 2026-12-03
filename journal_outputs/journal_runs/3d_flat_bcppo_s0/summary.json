@@ -1,0 +1,26 @@
+{
+  "name": "3d_flat_bcppo_s0",
+  "world": "3d",
+  "agent": "flat",
+  "algo": "bcppo",
+  "tag": "",
+  "seed": 0,
+  "demo": null,
+  "detector": "learned",
+  "steps": 150000,
+  "preset": "day",
+  "train_minutes": 13.82,
+  "wind": 0.0,
+  "stochastic": false,
+  "test": {
+    "success": 0.95,
+    "steps": 362.25,
+    "coverage": 0.9847826086956522,
+    "mean_uncertainty": 0.29929013550281525,
+    "defects_found": 43.05,
+    "false_positives": 8.35,
+    "miou": 0.5085071444511413,
+    "energy_used": 0.7983768115942019,
+    "return": 121.65838047601123
+  }
+}

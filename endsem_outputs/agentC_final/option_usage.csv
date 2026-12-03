@@ -1,0 +1,6 @@
+policy,explore,refine,return
+"PPO quality-aware, closed loop (end-sem) [stochastic]",0.8452,0.1186,0.0362
+"PPO quality-aware, closed loop (end-sem) [argmax]",0.9678,0.0,0.0322
+A2C Part I (scripted sub-agents),0.9411,0.0,0.0589
+A2C Part I (+ learned A),0.967,0.0,0.033
+RuleSupervisor,0.6506,0.3046,0.0448

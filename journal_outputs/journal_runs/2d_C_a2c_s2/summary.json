@@ -1,0 +1,30 @@
+{
+  "name": "2d_C_a2c_s2",
+  "world": "2d",
+  "agent": "C",
+  "algo": "a2c",
+  "tag": "",
+  "seed": 2,
+  "demo": null,
+  "detector": "learned",
+  "steps": 30000,
+  "preset": "day",
+  "train_minutes": 4.44,
+  "wind": 0.0,
+  "stochastic": true,
+  "test": {
+    "success": 0.15,
+    "steps": 36.2,
+    "coverage": 0.904296875,
+    "mean_uncertainty": 0.313953897356987,
+    "defects_found": 22.75,
+    "false_positives": 6.5,
+    "miou": 0.6329303331673145,
+    "energy_used": 0.933000000000001,
+    "return": 56.28906709915394
+  },
+  "subagents": {
+    "A": "journal 2d A dqfd",
+    "B": "journal 2d B ppo"
+  }
+}

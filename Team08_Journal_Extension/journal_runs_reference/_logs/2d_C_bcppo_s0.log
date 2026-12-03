@@ -1,0 +1,37 @@
+sub-agents inside the options: {'A': 'journal 2d A dqfd', 'B': 'journal 2d B ppo'}
+behaviour cloning: 200 teacher missions, 5715 decisions
+Eval num_timesteps=2000, episode_reward=55.91 +/- 19.78
+Episode length: 31.10 +/- 0.83
+New best mean reward!
+Eval num_timesteps=4000, episode_reward=59.89 +/- 22.24
+Episode length: 31.30 +/- 0.78
+New best mean reward!
+Eval num_timesteps=6000, episode_reward=75.86 +/- 4.26
+Episode length: 32.10 +/- 0.83
+New best mean reward!
+Eval num_timesteps=8000, episode_reward=69.26 +/- 15.80
+Episode length: 32.20 +/- 0.75
+Eval num_timesteps=10000, episode_reward=72.86 +/- 4.20
+Episode length: 32.40 +/- 0.92
+Eval num_timesteps=12000, episode_reward=66.24 +/- 16.15
+Episode length: 31.80 +/- 1.17
+Eval num_timesteps=14000, episode_reward=73.16 +/- 4.22
+Episode length: 32.10 +/- 0.94
+Eval num_timesteps=16000, episode_reward=72.35 +/- 5.06
+Episode length: 32.30 +/- 0.64
+Eval num_timesteps=18000, episode_reward=77.23 +/- 2.88
+Episode length: 32.70 +/- 0.90
+New best mean reward!
+Eval num_timesteps=20000, episode_reward=73.10 +/- 4.91
+Episode length: 31.90 +/- 0.83
+Eval num_timesteps=22000, episode_reward=74.60 +/- 3.14
+Episode length: 31.80 +/- 0.75
+Eval num_timesteps=24000, episode_reward=75.31 +/- 4.21
+Episode length: 31.80 +/- 1.08
+Eval num_timesteps=26000, episode_reward=73.81 +/- 4.23
+Episode length: 32.10 +/- 0.94
+Eval num_timesteps=28000, episode_reward=76.49 +/- 3.69
+Episode length: 32.00 +/- 0.77
+Eval num_timesteps=30000, episode_reward=73.70 +/- 5.00
+Episode length: 32.20 +/- 1.08
+[done] 2d_C_bcppo_s0: 1.4 min | test success 1.000 steps 31.900 coverage 0.998 mean_uncertainty 0.241 defects_found 25.300 false_positives 7.350 miou 0.701 energy_used 0.824 return 75.369

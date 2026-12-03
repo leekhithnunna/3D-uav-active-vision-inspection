@@ -1,0 +1,42 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796262693.484937   34625 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796262700.621883   34625 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+sub-agents inside the options: {'A': 'journal 3d A dqfd', 'B': 'journal 3d B ppo'}
+Eval num_timesteps=2000, episode_reward=20.31 +/- 22.36
+Episode length: 5.10 +/- 3.86
+New best mean reward!
+Eval num_timesteps=4000, episode_reward=27.11 +/- 9.77
+Episode length: 41.70 +/- 31.17
+New best mean reward!
+Eval num_timesteps=6000, episode_reward=125.87 +/- 25.13
+Episode length: 47.40 +/- 14.44
+New best mean reward!
+Eval num_timesteps=8000, episode_reward=86.55 +/- 47.51
+Episode length: 31.80 +/- 21.48
+Eval num_timesteps=10000, episode_reward=111.54 +/- 39.26
+Episode length: 41.00 +/- 20.95
+Eval num_timesteps=12000, episode_reward=111.25 +/- 29.08
+Episode length: 46.60 +/- 19.14
+Eval num_timesteps=14000, episode_reward=96.83 +/- 52.34
+Episode length: 43.60 +/- 24.35
+Eval num_timesteps=16000, episode_reward=93.87 +/- 46.22
+Episode length: 36.90 +/- 26.37
+Eval num_timesteps=18000, episode_reward=49.35 +/- 37.80
+Episode length: 53.60 +/- 36.56
+Eval num_timesteps=20000, episode_reward=123.52 +/- 29.97
+Episode length: 46.50 +/- 17.91
+Eval num_timesteps=22000, episode_reward=100.48 +/- 45.94
+Episode length: 35.10 +/- 19.53
+Eval num_timesteps=24000, episode_reward=101.70 +/- 44.56
+Episode length: 41.60 +/- 25.42
+Eval num_timesteps=26000, episode_reward=86.74 +/- 54.34
+Episode length: 35.00 +/- 22.35
+Eval num_timesteps=28000, episode_reward=114.39 +/- 39.87
+Episode length: 43.60 +/- 24.73
+Eval num_timesteps=30000, episode_reward=99.73 +/- 51.27
+Episode length: 52.60 +/- 33.37
+[done] 3d_C_dqn_s1: 6.9 min | test success 1.000 steps 32.850 coverage 0.753 mean_uncertainty 0.465 defects_found 32.250 false_positives 7.000 miou 0.386 energy_used 0.291 return 94.543

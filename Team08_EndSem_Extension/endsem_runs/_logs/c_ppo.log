@@ -1,0 +1,55 @@
+Eval num_timesteps=5000, episode_reward=55.69 +/- 3.74
+Episode length: 38.20 +/- 0.40
+New best mean reward!
+Eval num_timesteps=10000, episode_reward=58.29 +/- 2.56
+Episode length: 38.20 +/- 0.60
+New best mean reward!
+Eval num_timesteps=15000, episode_reward=57.20 +/- 2.94
+Episode length: 38.20 +/- 0.40
+Eval num_timesteps=20000, episode_reward=57.70 +/- 5.49
+Episode length: 37.80 +/- 0.60
+Eval num_timesteps=25000, episode_reward=57.06 +/- 6.65
+Episode length: 37.90 +/- 0.83
+Eval num_timesteps=30000, episode_reward=70.15 +/- 3.61
+Episode length: 31.40 +/- 1.69
+New best mean reward!
+Eval num_timesteps=35000, episode_reward=68.82 +/- 6.87
+Episode length: 33.60 +/- 2.01
+Eval num_timesteps=40000, episode_reward=68.51 +/- 7.17
+Episode length: 33.10 +/- 2.30
+Eval num_timesteps=45000, episode_reward=68.07 +/- 3.20
+Episode length: 31.40 +/- 2.20
+Eval num_timesteps=50000, episode_reward=68.67 +/- 5.06
+Episode length: 30.30 +/- 1.73
+Eval num_timesteps=55000, episode_reward=69.57 +/- 2.84
+Episode length: 31.20 +/- 1.78
+Eval num_timesteps=60000, episode_reward=64.95 +/- 11.79
+Episode length: 31.90 +/- 2.77
+Eval num_timesteps=65000, episode_reward=68.27 +/- 3.94
+Episode length: 32.30 +/- 2.00
+Eval num_timesteps=70000, episode_reward=67.90 +/- 4.49
+Episode length: 32.70 +/- 1.79
+Eval num_timesteps=75000, episode_reward=68.00 +/- 3.78
+Episode length: 31.20 +/- 1.54
+Eval num_timesteps=80000, episode_reward=68.65 +/- 3.38
+Episode length: 31.80 +/- 1.25
+Eval num_timesteps=85000, episode_reward=67.86 +/- 3.75
+Episode length: 31.90 +/- 1.51
+Eval num_timesteps=90000, episode_reward=67.67 +/- 9.50
+Episode length: 30.90 +/- 1.97
+Eval num_timesteps=95000, episode_reward=69.26 +/- 2.83
+Episode length: 30.30 +/- 1.68
+Eval num_timesteps=100000, episode_reward=67.40 +/- 7.29
+Episode length: 31.70 +/- 1.73
+training time 3.4 min
+policy                                          return   success     steps defects_f false_pos      miou energy_us
+PPO quality-aware, closed loop (end-sem)        65.930     0.850    33.400    23.100     1.900     0.598     0.930
+A2C Part I (scripted sub-agents)                61.899     1.000    17.200    21.500     2.150     0.528     0.517
+A2C Part I (+ learned A)                        67.230     1.000    29.850    22.950     2.050     0.589     0.844
+RuleSupervisor                                  69.928     1.000    27.900    23.250     2.250     0.638     0.912
+PPO quality-aware, closed loop (end-sem)     explore 0.97  refine 0.00  return 0.03
+A2C Part I (scripted sub-agents)             explore 0.94  refine 0.00  return 0.06
+A2C Part I (+ learned A)                     explore 0.97  refine 0.00  return 0.03
+RuleSupervisor                               explore 0.65  refine 0.32  return 0.04
+
+All outputs in /home/claude/ref_runs/c_ppo

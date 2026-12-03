@@ -1,0 +1,26 @@
+{
+  "name": "3d_A_ppo_s0",
+  "world": "3d",
+  "agent": "A",
+  "algo": "ppo",
+  "tag": "",
+  "seed": 0,
+  "demo": null,
+  "detector": "learned",
+  "steps": 150000,
+  "preset": "day",
+  "train_minutes": 12.39,
+  "wind": 0.0,
+  "stochastic": false,
+  "test": {
+    "success": 0.0,
+    "steps": 431.0,
+    "coverage": 0.9094202898550726,
+    "mean_uncertainty": 0.35095478445291517,
+    "defects_found": 40.15,
+    "false_positives": 8.3,
+    "miou": 0.4832432121038437,
+    "energy_used": 0.6428753623188503,
+    "return": -2.4919425142891476
+  }
+}

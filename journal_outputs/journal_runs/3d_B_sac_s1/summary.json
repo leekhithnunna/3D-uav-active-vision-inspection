@@ -1,0 +1,26 @@
+{
+  "name": "3d_B_sac_s1",
+  "world": "3d",
+  "agent": "B",
+  "algo": "sac",
+  "tag": "",
+  "seed": 1,
+  "demo": null,
+  "detector": "learned",
+  "steps": 60000,
+  "preset": "day",
+  "train_minutes": 26.19,
+  "wind": 1.0,
+  "stochastic": false,
+  "test": {
+    "success": 0.35,
+    "steps": 24.43,
+    "coverage": 0.0036231884057971024,
+    "mean_uncertainty": 0.9973333042860031,
+    "defects_found": 0.22,
+    "false_positives": 0.03,
+    "miou": 0.0027629382349550723,
+    "energy_used": 0.09063884057970899,
+    "return": -0.17881797736044974
+  }
+}

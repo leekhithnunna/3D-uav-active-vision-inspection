@@ -1,0 +1,35 @@
+DQfD: 60 NBV-planner demonstrations (13825 transitions, demo success 1.00)
+Eval num_timesteps=10000, episode_reward=35.91 +/- 1.65
+Episode length: 229.50 +/- 23.98
+New best mean reward!
+Eval num_timesteps=20000, episode_reward=35.49 +/- 1.03
+Episode length: 232.40 +/- 13.14
+Eval num_timesteps=30000, episode_reward=35.74 +/- 1.26
+Episode length: 230.40 +/- 19.28
+Eval num_timesteps=40000, episode_reward=35.73 +/- 0.85
+Episode length: 229.20 +/- 13.84
+Eval num_timesteps=50000, episode_reward=36.23 +/- 0.89
+Episode length: 224.60 +/- 13.25
+New best mean reward!
+Eval num_timesteps=60000, episode_reward=35.28 +/- 0.85
+Episode length: 236.90 +/- 13.62
+Eval num_timesteps=70000, episode_reward=35.69 +/- 0.84
+Episode length: 231.30 +/- 12.28
+Eval num_timesteps=80000, episode_reward=36.45 +/- 1.21
+Episode length: 220.80 +/- 19.70
+New best mean reward!
+Eval num_timesteps=90000, episode_reward=36.07 +/- 0.83
+Episode length: 225.20 +/- 13.59
+Eval num_timesteps=100000, episode_reward=35.76 +/- 0.89
+Episode length: 229.30 +/- 14.04
+Eval num_timesteps=110000, episode_reward=35.36 +/- 0.57
+Episode length: 235.10 +/- 8.24
+Eval num_timesteps=120000, episode_reward=35.04 +/- 1.82
+Episode length: 238.80 +/- 24.42
+Eval num_timesteps=130000, episode_reward=35.35 +/- 0.81
+Episode length: 235.00 +/- 13.50
+Eval num_timesteps=140000, episode_reward=36.13 +/- 1.06
+Episode length: 224.10 +/- 15.12
+Eval num_timesteps=150000, episode_reward=35.71 +/- 0.90
+Episode length: 231.90 +/- 13.00
+[done] 3d_A_dqfd_s0: 5.4 min | test success 1.000 steps 235.000 coverage 0.989 mean_uncertainty 0.280 defects_found 47.100 false_positives 10.050 miou 0.574 energy_used 0.356 return 35.414

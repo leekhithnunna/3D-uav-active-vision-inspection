@@ -1,0 +1,30 @@
+{
+  "name": "3d_C_dqn_s0",
+  "world": "3d",
+  "agent": "C",
+  "algo": "dqn",
+  "tag": "",
+  "seed": 0,
+  "demo": null,
+  "detector": "learned",
+  "steps": 30000,
+  "preset": "day",
+  "train_minutes": 2.39,
+  "wind": 0.0,
+  "stochastic": true,
+  "test": {
+    "success": 1.0,
+    "steps": 46.1,
+    "coverage": 0.790036231884058,
+    "mean_uncertainty": 0.4349354118108749,
+    "defects_found": 35.2,
+    "false_positives": 7.5,
+    "miou": 0.42328606559894977,
+    "energy_used": 0.40422028985507297,
+    "return": 103.3604209276723
+  },
+  "subagents": {
+    "A": "journal 3d A dqfd",
+    "B": "journal 3d B td3"
+  }
+}
